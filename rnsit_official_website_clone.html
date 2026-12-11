@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RNS Institute of Technology | RNSIT Bengaluru</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        rns: {
+                            dark: '#07172d',
+                            navy: '#0b2343',
+                            blue: '#153b6e',
+                            orange: '#e67e22',
+                            gold: '#f39c12',
+                            gray: '#f4f6f9'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- Top Utility Bar (Matching rnsit.ac.in) -->
+    <div class="bg-rns-dark text-slate-200 text-[11px] sm:text-xs border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 py-1.5 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-3">
+                <span class="cursor-default select-none">Student/Parent Portal</span>
+                <span class="text-slate-600">|</span>
+                <span class="cursor-default select-none">Events</span>
+                <span class="text-slate-600">|</span>
+                <span class="cursor-default select-none">Event Calendar</span>
+                <span class="text-slate-600">|</span>
+                <span class="cursor-default select-none">Hall of Fame</span>
+                <span class="text-slate-600 hidden sm:inline">|</span>
+                <span class="cursor-default select-none hidden sm:inline">Autonomous</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+                <span class="text-amber-400 font-medium cursor-default select-none">Accreditations: NAAC 'A+' | NIRF | NBA</span>
+                <span class="text-slate-600">|</span>
+                <span class="cursor-default select-none">Disclosures</span>
+                <span class="text-slate-600">|</span>
+                <span class="cursor-default select-none">Fee Structure</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Standard College Header -->
+    <header class="bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center gap-3">
+            <!-- Emblem & Institutional Name -->
+            <div class="flex items-center gap-3.5">
+                <div class="w-14 h-14 rounded-lg bg-rns-navy flex items-center justify-center border-2 border-rns-orange shrink-0">
+                    <svg class="w-9 h-9 text-rns-gold" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M32 6L8 18V32C8 46.8 18.2 58.6 32 62C45.8 58.6 56 46.8 56 32V18L32 6Z" stroke="currentColor" stroke-width="3" fill="#0b2343"/>
+                        <path d="M22 26H42M32 18V46M20 38L32 46L44 38" stroke="#f39c12" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <p class="text-[11px] font-semibold text-rns-orange uppercase tracking-wide">R. N. Shetty Trust®</p>
+                    <h1 class="text-lg sm:text-2xl font-bold text-rns-navy tracking-tight leading-snug">
+                        RNS INSTITUTE OF TECHNOLOGY
+                    </h1>
+                    <p class="text-[11px] sm:text-xs text-slate-600">
+                        Autonomous Institution Affiliated to VTU, Belagavi | Approved by AICTE, New Delhi | Accredited by NAAC with 'A+' Grade
+                    </p>
+                    <p class="text-[11px] text-slate-500">
+                        Dr. Vishnuvardhan Road, R R Nagar Post, Channasandra, Bengaluru - 560 098
+                    </p>
+                </div>
+            </div>
+
+            <!-- Standard Admission Codes & Inert Enquiry Button -->
+            <div class="flex flex-wrap items-center justify-center gap-2 shrink-0">
+                <div class="border border-slate-300 bg-rns-gray px-3 py-1.5 rounded text-center">
+                    <span class="block text-[10px] font-semibold text-slate-500 uppercase">CET CODE</span>
+                    <span class="text-sm font-bold text-rns-navy">E118</span>
+                </div>
+                <div class="border border-slate-300 bg-rns-gray px-3 py-1.5 rounded text-center">
+                    <span class="block text-[10px] font-semibold text-slate-500 uppercase">COMEDK CODE</span>
+                    <span class="text-sm font-bold text-rns-navy">E104</span>
+                </div>
+                <span class="cursor-default select-none bg-rns-orange text-white text-xs font-semibold px-4 py-2.5 rounded">
+                    Admission Enquiry 2026
+                </span>
+            </div>
+        </div>
+
+        <!-- Standard Horizontal Navbar (All Inert / Non-working) -->
+        <nav class="bg-rns-navy text-white border-t border-slate-700">
+            <div class="max-w-7xl mx-auto px-4">
+                <ul class="flex flex-wrap items-center justify-center md:justify-start text-xs sm:text-[13px] font-medium">
+                    <li class="px-3.5 py-2.5 bg-rns-orange text-white font-semibold cursor-default select-none">Home</li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">About <i class="fa-solid fa-caret-down text-[10px] ml-1 opacity-75"></i></li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">Campus <i class="fa-solid fa-caret-down text-[10px] ml-1 opacity-75"></i></li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">Departments <i class="fa-solid fa-caret-down text-[10px] ml-1 opacity-75"></i></li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">R&amp;D, MoU <i class="fa-solid fa-caret-down text-[10px] ml-1 opacity-75"></i></li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">Placements <i class="fa-solid fa-caret-down text-[10px] ml-1 opacity-75"></i></li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">Admissions <i class="fa-solid fa-caret-down text-[10px] ml-1 opacity-75"></i></li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">CoE Exams <i class="fa-solid fa-caret-down text-[10px] ml-1 opacity-75"></i></li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">Alumni</li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">Quick Links <i class="fa-solid fa-caret-down text-[10px] ml-1 opacity-75"></i></li>
+                    <li class="px-3.5 py-2.5 hover:bg-rns-blue cursor-default select-none">Contact Us</li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Announcements Strip -->
+    <div class="bg-slate-100 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 py-2 flex items-center gap-3 overflow-hidden">
+            <span class="bg-rns-orange text-white text-[11px] font-bold uppercase px-2.5 py-0.5 rounded shrink-0">
+                Announcements
+            </span>
+            <p class="text-xs text-slate-700 truncate">
+                Applications invited for Dr. RN Shetty Doctoral Fellowship 2026 &nbsp;|&nbsp; The Admissions Office will remain open on all Saturdays &amp; Sundays &nbsp;|&nbsp; RNSIT bags 13 Ranks in 26th VTU Convocation &nbsp;|&nbsp; ICAMET 2026
+            </p>
+        </div>
+    </div>
+
+    <!-- Standard Campus Banner (Modest Institutional Style) -->
+    <section class="relative bg-rns-navy text-white">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=75"
+                 onerror="this.src='https://placehold.co/1600x450/0b2343/ffffff?text=RNS+Institute+of+Technology+Bengaluru'"
+                 alt="RNSIT Campus"
+                 class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-rns-navy/75"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 py-12 sm:py-16">
+            <div class="max-w-2xl space-y-4">
+                <span class="inline-block bg-rns-orange text-white text-xs font-semibold px-3 py-1 rounded">
+                    Admissions - 2026 Open Now
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-bold leading-tight">
+                    Welcome to RNS Institute of Technology
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                    Established in 2001 by Late Dr. R. N. Shetty, RNSIT is committed to imparting quality technical and management education with strong industry integration and research culture.
+                </p>
+                <div class="flex flex-wrap items-center gap-3 pt-1">
+                    <span class="cursor-default select-none bg-rns-orange text-white text-xs font-semibold px-5 py-2.5 rounded">
+                        Apply Now
+                    </span>
+                    <span class="cursor-default select-none bg-white text-rns-navy text-xs font-semibold px-5 py-2.5 rounded">
+                        RNSIT Brochure
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Two-Column Section: CoE Notifications & About RNSIT -->
+    <section class="max-w-7xl mx-auto px-4 py-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- Left Column: CoE Notifications & Circulars -->
+            <div class="lg:col-span-5">
+                <div class="border border-slate-200 rounded-lg overflow-hidden bg-white">
+                    <div class="bg-rns-navy text-white px-4 py-3 flex items-center justify-between">
+                        <h3 class="font-bold text-sm uppercase tracking-wide">
+                            <i class="fa-solid fa-bell text-rns-orange mr-1.5"></i> CoE Notifications &amp; Circulars
+                        </h3>
+                        <span class="text-[11px] text-slate-300 cursor-default select-none">View All</span>
+                    </div>
+
+                    <div class="divide-y divide-slate-200">
+                        <div class="p-3.5 flex items-start gap-3">
+                            <div class="bg-rns-gray border border-slate-300 rounded px-2.5 py-1.5 text-center shrink-0 w-16">
+                                <span class="block text-xs font-bold text-rns-navy">30 NOV</span>
+                                <span class="block text-[10px] text-slate-500">2026</span>
+                            </div>
+                            <div class="space-y-1">
+                                <p class="text-xs font-semibold text-slate-800 leading-snug">
+                                    DRAFT TIME TABLE OF MCA ODD SEM EXAMS
+                                </p>
+                                <span class="inline-block text-[11px] font-semibold text-rns-orange cursor-default select-none">
+                                    Download Now »
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-3.5 flex items-start gap-3">
+                            <div class="bg-rns-gray border border-slate-300 rounded px-2.5 py-1.5 text-center shrink-0 w-16">
+                                <span class="block text-xs font-bold text-rns-navy">20 NOV</span>
+                                <span class="block text-[10px] text-slate-500">2026</span>
+                            </div>
+                            <div class="space-y-1">
+                                <p class="text-xs font-semibold text-slate-800 leading-snug">
+                                    Applications invited for Dr. RN Shetty Doctoral Fellowship 2026
+                                </p>
+                                <span class="inline-block text-[11px] font-semibold text-rns-orange cursor-default select-none">
+                                    Download Now »
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-3.5 flex items-start gap-3">
+                            <div class="bg-rns-gray border border-slate-300 rounded px-2.5 py-1.5 text-center shrink-0 w-16">
+                                <span class="block text-xs font-bold text-rns-navy">16 OCT</span>
+                                <span class="block text-[10px] text-slate-500">2026</span>
+                            </div>
+                            <div class="space-y-1">
+                                <p class="text-xs font-semibold text-slate-800 leading-snug">
+                                    SUMMER SEM REVALUATION NOTIFICATION
+                                </p>
+                                <span class="inline-block text-[11px] font-semibold text-rns-orange cursor-default select-none">
+                                    Download Now »
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-3.5 flex items-start gap-3">
+                            <div class="bg-rns-gray border border-slate-300 rounded px-2.5 py-1.5 text-center shrink-0 w-16">
+                                <span class="block text-xs font-bold text-rns-navy">08 SEP</span>
+                                <span class="block text-[10px] text-slate-500">2026</span>
+                            </div>
+                            <div class="space-y-1">
+                                <p class="text-xs font-semibold text-slate-800 leading-snug">
+                                    TIME TABLE FOR SUMMER SEMESTER EXAMINATIONS [2024 SCHEME]
+                                </p>
+                                <span class="inline-block text-[11px] font-semibold text-rns-orange cursor-default select-none">
+                                    Download Now »
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: About RNSIT & Vision/Mission -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="border border-slate-200 rounded-lg p-5 bg-white">
+                    <div class="border-b border-slate-200 pb-2.5 mb-3.5 flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-rns-navy">About RNSIT</h3>
+                        <span class="text-xs text-rns-orange font-semibold cursor-default select-none">Read More »</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3">
+                        R N S Institute of Technology (RNSIT) established in the year 2001, is the brainchild of the Group Chairman, Dr. R. N. Shetty. The Murudeshwar Group of Companies headed by Sri. R. N. Shetty is a leading player in many industries viz construction, manufacturing, hotel, automobile, power &amp; IT services and education.
+                    </p>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        With a sprawling green campus located on Dr. Vishnuvardhan Road, Channasandra, Bengaluru, RNSIT offers 8 Undergraduate Engineering programs, MBA, MCA, and Ph.D. research centers recognized by Visvesvaraya Technological University (VTU).
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="border border-slate-200 rounded-lg p-4 bg-rns-gray">
+                        <h4 class="font-bold text-sm text-rns-navy mb-1.5 flex items-center gap-2">
+                            <i class="fa-solid fa-eye text-rns-orange"></i> Our Vision
+                        </h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Building RNSIT into a World Class Institution by imparting quality education and promoting research &amp; innovation with ethical values.
+                        </p>
+                    </div>
+                    <div class="border border-slate-200 rounded-lg p-4 bg-rns-gray">
+                        <h4 class="font-bold text-sm text-rns-navy mb-1.5 flex items-center gap-2">
+                            <i class="fa-solid fa-bullseye text-rns-orange"></i> Our Mission
+                        </h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            To impart high quality education in Engineering, Technology and Management with a strong emphasis on practical learning and industry collaboration.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Institutional Strengths Strip (Matching real RNSIT metrics) -->
+    <section class="bg-rns-navy text-white py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <h3 class="text-center text-base sm:text-lg font-bold uppercase tracking-wide mb-6">
+                RNSIT at a Glance
+            </h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 text-center">
+                <div class="bg-rns-blue/60 border border-slate-700 rounded p-3">
+                    <p class="text-xl font-bold text-rns-gold">2001</p>
+                    <p class="text-[11px] text-slate-300 mt-0.5">Established</p>
+                </div>
+                <div class="bg-rns-blue/60 border border-slate-700 rounded p-3">
+                    <p class="text-xl font-bold text-rns-gold">8</p>
+                    <p class="text-[11px] text-slate-300 mt-0.5">UG Programs</p>
+                </div>
+                <div class="bg-rns-blue/60 border border-slate-700 rounded p-3">
+                    <p class="text-xl font-bold text-rns-gold">2</p>
+                    <p class="text-[11px] text-slate-300 mt-0.5">PG Programs</p>
+                </div>
+                <div class="bg-rns-blue/60 border border-slate-700 rounded p-3">
+                    <p class="text-xl font-bold text-rns-gold">5600</p>
+                    <p class="text-[11px] text-slate-300 mt-0.5">Campus Strength</p>
+                </div>
+                <div class="bg-rns-blue/60 border border-slate-700 rounded p-3">
+                    <p class="text-xl font-bold text-rns-gold">312</p>
+                    <p class="text-[11px] text-slate-300 mt-0.5">Faculty</p>
+                </div>
+                <div class="bg-rns-blue/60 border border-slate-700 rounded p-3">
+                    <p class="text-xl font-bold text-rns-gold">235</p>
+                    <p class="text-[11px] text-slate-300 mt-0.5">VTU Ranks</p>
+                </div>
+                <div class="bg-rns-blue/60 border border-slate-700 rounded p-3">
+                    <p class="text-xl font-bold text-rns-gold">50 LPA</p>
+                    <p class="text-[11px] text-slate-300 mt-0.5">Highest CTC</p>
+                </div>
+                <div class="bg-rns-blue/60 border border-slate-700 rounded p-3">
+                    <p class="text-xl font-bold text-rns-gold">40</p>
+                    <p class="text-[11px] text-slate-300 mt-0.5">Patents</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section class="max-w-7xl mx-auto px-4 py-10">
+        <div class="border-b border-slate-200 pb-2.5 mb-6 flex items-center justify-between">
+            <h3 class="text-lg sm:text-xl font-bold text-rns-navy">Academic Departments</h3>
+            <span class="text-xs text-slate-500">UG &amp; PG Programs</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3.5 text-xs">
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">CSE</span>
+                <span class="text-slate-500 text-[11px]">Computer Science &amp; Engg.</span>
+            </div>
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">ECE</span>
+                <span class="text-slate-500 text-[11px]">Electronics &amp; Comm. Engg.</span>
+            </div>
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">ISE</span>
+                <span class="text-slate-500 text-[11px]">Information Science &amp; Engg.</span>
+            </div>
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">EEE</span>
+                <span class="text-slate-500 text-[11px]">Electrical &amp; Electronics Engg.</span>
+            </div>
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">MECH</span>
+                <span class="text-slate-500 text-[11px]">Mechanical Engineering</span>
+            </div>
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">CIVIL</span>
+                <span class="text-slate-500 text-[11px]">Civil Engineering</span>
+            </div>
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">CSE (AI &amp; ML)</span>
+                <span class="text-slate-500 text-[11px]">Artificial Intelligence &amp; ML</span>
+            </div>
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">CSE (Data Science)</span>
+                <span class="text-slate-500 text-[11px]">Data Science Specialization</span>
+            </div>
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">CSE (Cyber Security)</span>
+                <span class="text-slate-500 text-[11px]">Cyber Security Specialization</span>
+            </div>
+            <div class="border border-slate-200 rounded p-3.5 bg-white hover:border-rns-navy cursor-default select-none">
+                <span class="font-bold text-rns-navy block">MCA &amp; MBA</span>
+                <span class="text-slate-500 text-[11px]">Postgraduate Departments</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Achievements Section -->
+    <section class="bg-rns-gray border-t border-slate-200 py-10">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="border-b border-slate-300 pb-2.5 mb-6 flex items-center justify-between">
+                <h3 class="text-lg sm:text-xl font-bold text-rns-navy">News &amp; Achievements</h3>
+                <span class="text-xs text-rns-orange font-semibold cursor-default select-none">All Events »</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="bg-white border border-slate-200 rounded-lg p-4">
+                    <span class="text-[11px] font-semibold text-rns-orange uppercase">Placements</span>
+                    <h4 class="font-bold text-sm text-rns-navy mt-1">
+                        CSE AI&amp;ML Student Bags Whopping Offer of 50 LPA
+                    </h4>
+                    <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                        Department of CSE (AI &amp; ML) congratulates our final year student on securing a prestigious campus placement package of 50 LPA.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-lg p-4">
+                    <span class="text-[11px] font-semibold text-rns-orange uppercase">Student Club</span>
+                    <h4 class="font-bold text-sm text-rns-navy mt-1">
+                        Inauguration Ceremony of PRISM AI Club
+                    </h4>
+                    <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                        PRISM AI Club was formally inaugurated to foster student-led workshops, hackathons, and research projects in Artificial Intelligence.
+                    </p>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-lg p-4">
+                    <span class="text-[11px] font-semibold text-rns-orange uppercase">Workshop</span>
+                    <h4 class="font-bold text-sm text-rns-navy mt-1">
+                        Dept. of CSE Presents JOY OF CODING
+                    </h4>
+                    <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                        Hands-on coding series conducted by the Department of Computer Science &amp; Engineering for undergraduate students.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Standard RNSIT Footer -->
+    <footer class="bg-rns-navy text-slate-300 pt-10">
+        <div class="max-w-7xl mx-auto px-4 pb-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-xs">
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase mb-3">RNSIT Bengaluru</h4>
+                <p class="text-slate-400 leading-relaxed">
+                    RNS Institute of Technology is an autonomous engineering college affiliated to VTU, Belagavi, approved by AICTE, and accredited by NAAC with 'A+' Grade.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase mb-3">Quick Links</h4>
+                <ul class="space-y-1.5 text-slate-400">
+                    <li class="cursor-default select-none">Mandatory Disclosures</li>
+                    <li class="cursor-default select-none">NAAC &amp; IQAC</li>
+                    <li class="cursor-default select-none">NIRF Data</li>
+                    <li class="cursor-default select-none">Grievance Redressal</li>
+                    <li class="cursor-default select-none">Anti-Ragging Cell</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase mb-3">Admissions &amp; Exams</h4>
+                <ul class="space-y-1.5 text-slate-400">
+                    <li class="cursor-default select-none">UG &amp; PG Admissions</li>
+                    <li class="cursor-default select-none">Fee Structure</li>
+                    <li class="cursor-default select-none">CoE Examination Portal</li>
+                    <li class="cursor-default select-none">Academic Calendar</li>
+                    <li class="cursor-default select-none">Scholarships</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase mb-3">Contact Us</h4>
+                <p class="text-slate-400 leading-relaxed mb-2">
+                    Dr. Vishnuvardhan Road, R R Nagar Post, Channasandra, Bengaluru - 560 098
+                </p>
+                <p class="text-slate-300"><i class="fa-solid fa-phone text-rns-orange mr-1.5"></i> +91 80286 11880 / 1 / 2</p>
+                <p class="text-slate-300 mt-1"><i class="fa-solid fa-envelope text-rns-orange mr-1.5"></i> info@rnsit.ac.in</p>
+            </div>
+        </div>
+
+        <!-- Bottom Sub-Footer with Discreet Hidden PDF Trigger -->
+        <div class="bg-rns-dark border-t border-slate-800 py-3.5">
+            <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2 text-[11px] text-slate-400">
+                <div class="flex items-center gap-3">
+                    <span class="cursor-default select-none">Mandatory Disclosures</span>
+                    <span>|</span>
+                    <span class="cursor-default select-none">Privacy Policy</span>
+                    <span>|</span>
+                    <span class="cursor-default select-none">Sitemap</span>
+                </div>
+                <div>
+                    <!-- HIDDEN TRIGGER: Clicking "2026" or the period after "RNSIT." opens the PDF modal -->
+                    <span>© <span id="hiddenPdfTrigger" class="cursor-default select-none" title="">2026</span> RNSIT. All Rights Reserved.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- HIDDEN MODAL FOR UPLOADED PDF: "Program 7 -12.pdf"                    -->
+    <!-- ===================================================================== -->
+    <div id="pdfModal" class="fixed inset-0 z-50 hidden bg-slate-950/75 flex items-center justify-center p-3 sm:p-6">
+        <div class="bg-white w-full max-w-4xl rounded-xl shadow-2xl border border-slate-300 flex flex-col max-h-[90vh] overflow-hidden">
+            
+            <!-- Modal Header -->
+            <div class="bg-rns-navy text-white px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-file-pdf text-rns-orange text-lg"></i>
+                    <div>
+                        <h3 class="font-bold text-sm sm:text-base">Program 7 -12.pdf</h3>
+                        <p class="text-[11px] text-slate-300">Java Lab Programs (Programs 7 to 12 • 7 Pages)</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <button id="downloadPdfBtn" type="button" class="bg-rns-orange hover:bg-amber-600 text-white font-semibold text-xs px-3.5 py-2 rounded flex items-center gap-1.5 cursor-pointer">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Download PDF</span>
+                    </button>
+                    <button id="copyAllCodeBtn" type="button" class="bg-white/15 hover:bg-white/25 text-white font-semibold text-xs px-3 py-2 rounded flex items-center gap-1.5 cursor-pointer">
+                        <i class="fa-regular fa-copy"></i>
+                        <span id="copyBtnText">Copy All</span>
+                    </button>
+                    <button id="closePdfModalBtn" type="button" class="w-8 h-8 rounded bg-white/10 hover:bg-red-600 text-white flex items-center justify-center cursor-pointer" aria-label="Close">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Program Jump Tabs -->
+            <div class="bg-slate-100 border-b border-slate-200 px-4 py-2 flex flex-wrap items-center gap-1.5">
+                <button type="button" data-target="prog-7" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-rns-navy text-white cursor-pointer">Program 7</button>
+                <button type="button" data-target="prog-8" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 8</button>
+                <button type="button" data-target="prog-9" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 9</button>
+                <button type="button" data-target="prog-10" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 10</button>
+                <button type="button" data-target="prog-11" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 11</button>
+                <button type="button" data-target="prog-12" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 12</button>
+            </div>
+
+            <!-- Scrollable Code Viewer -->
+            <div id="pdfScrollContainer" class="p-4 overflow-y-auto space-y-5 bg-slate-100 flex-1">
+                
+                <!-- Program 7 -->
+                <div id="prog-7" class="bg-white rounded-lg border border-slate-300 p-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5">
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 7: DivisionByZeroException</h4>
+                        <span class="text-[11px] font-mono text-slate-500">Page 1</span>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>import java.util.Scanner;
+class DivisionByZeroException extends Exception {
+    public DivisionByZeroException(String message) {
+        super(message);
+    }
+}
+class Calculator {
+    public static double divide(int numerator, int denominator)
+            throws DivisionByZeroException {
+        if (denominator == 0) {
+            throw new DivisionByZeroException("Division by zero is not allowed");
+        }
+        return (double) numerator / denominator;
+    }
+}
+public class Program9 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        try {
+            System.out.println("Enter the value of numerator:");
+            int numerator = sc.nextInt();
+            System.out.println("Enter the value of denominator:");
+            int denominator = sc.nextInt();
+            double result = Calculator.divide(numerator, denominator);
+            System.out.println("Result of division: " + result);
+        } catch (DivisionByZeroException e) {
+            System.out.println("Exception caught: " + e.getMessage());
+        } finally {
+            sc.close();
+            System.out.println("Finally block executed");
+        }
+    }
+}</code></pre>
+                </div>
+
+                <!-- Program 8 -->
+                <div id="prog-8" class="bg-white rounded-lg border border-slate-300 p-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5">
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 8: MyRunnable (Multithreading)</h4>
+                        <span class="text-[11px] font-mono text-slate-500">Page 2</span>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>class MyRunnable implements Runnable {
+    private String threadName;
+    public MyRunnable(String name) {
+        this.threadName = name;
+    }
+    @Override
+    public void run() {
+        try {
+            for (int i = 1; i &lt;= 5; i++) {
+                System.out.println(threadName + " - Count: " + i);
+                Thread.sleep(500);
+            }
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+    }
+}
+public class Program11 {
+    public static void main(String[] args) {
+        MyRunnable myRunnable1 = new MyRunnable("Thread 1");
+        MyRunnable myRunnable2 = new MyRunnable("Thread 2");
+        Thread thread1 = new Thread(myRunnable1);
+        Thread thread2 = new Thread(myRunnable2);
+        thread1.start();
+        thread2.start();
+    }
+}</code></pre>
+                </div>
+
+                <!-- Program 9 -->
+                <div id="prog-9" class="bg-white rounded-lg border border-slate-300 p-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5">
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 9: StringOperations</h4>
+                        <span class="text-[11px] font-mono text-slate-500">Pages 2 - 4</span>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>package lab1;
+import java.util.Scanner;
+class StringOperations {
+    Scanner sc = new Scanner(System.in);
+    // Read a string
+    String readString() {
+        System.out.print("Enter string: ");
+        return sc.nextLine();
+    }
+    // Extract characters
+    void extractCharacter(String str) {
+        for (int i = 0; i &lt; str.length(); i++) {
+            System.out.println(str.charAt(i));
+        }
+    }
+    // Compare strings
+    void compareStrings(String str1, String str2) {
+        if (str1.equals(str2))
+            System.out.println("Strings are equal");
+        else
+            System.out.println("Strings are not equal");
+    }
+    // Search character or substring
+    void searchString(String str, String key) {
+        if (str.contains(key))
+            System.out.println(key + " found");
+        else
+            System.out.println(key + " not found");
+    }
+    // Modify string
+    void modifyString(String str) {
+        System.out.println("Uppercase: " + str.toUpperCase());
+        System.out.println("Lowercase: " + str.toLowerCase());
+        System.out.println("Replace: " + str.replace(str.charAt(0), '@'));
+    }
+}
+public class StringMain {
+    public static void main(String[] args) {
+        StringOperations obj = new StringOperations();
+        String str1 = obj.readString();
+        System.out.println("Characters:");
+        obj.extractCharacter(str1);
+        System.out.print("Enter another string: ");
+        String str2 = obj.sc.nextLine();
+        obj.compareStrings(str1, str2);
+        System.out.print("Enter character/substring to search: ");
+        String key = obj.sc.nextLine();
+        obj.searchString(str1, key);
+        obj.modifyString(str1);
+    }
+}</code></pre>
+                </div>
+
+                <!-- Program 10 -->
+                <div id="prog-10" class="bg-white rounded-lg border border-slate-300 p-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5">
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 10: PalindromeValidator</h4>
+                        <span class="text-[11px] font-mono text-slate-500">Pages 4 - 5</span>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>package lab1;
+import java.util.Scanner;
+class StringInput {
+    String getString() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a string: ");
+        return sc.nextLine();
+    }
+}
+class PalindromeValidator {
+    boolean checkPalindrome(String str) {
+        String rev = "";
+        for (int i = str.length() - 1; i &gt;= 0; i--) {
+            rev = rev + str.charAt(i);
+        }
+        return str.equals(rev);
+    }
+}
+class ValidationResult {
+    void displayResult(boolean result) {
+        if (result)
+            System.out.println("The string is a palindrome.");
+        else
+            System.out.println("The string is not a palindrome.");
+    }
+}
+public class SolidMain {
+    public static void main(String[] args) {
+        StringInput input = new StringInput();
+        PalindromeValidator validator = new PalindromeValidator();
+        ValidationResult result = new ValidationResult();
+        String str = input.getString();
+        boolean value = validator.checkPalindrome(str);
+        result.displayResult(value);
+    }
+}</code></pre>
+                </div>
+
+                <!-- Program 11 -->
+                <div id="prog-11" class="bg-white rounded-lg border border-slate-300 p-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5">
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 11: StringCompressor</h4>
+                        <span class="text-[11px] font-mono text-slate-500">Pages 5 - 6</span>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>package lab1;
+import java.util.Scanner;
+class StringCompressor {
+    // Accept string from user
+    String getString() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a string: ");
+        return sc.nextLine();
+    }
+    // Compress the string
+    String compressString(String str) {
+        String result = "";
+        for (int i = 0; i &lt; str.length(); i++) {
+            int count = 1;
+            while (i + 1 &lt; str.length() &amp;&amp;
+                   str.charAt(i) == str.charAt(i + 1)) {
+                count++;
+                i++;
+            }
+            result = result + str.charAt(i) + count;
+        }
+        return result;
+    }
+}
+public class CompressorMain {
+    public static void main(String[] args) {
+        StringCompressor obj = new StringCompressor();
+        String str = obj.getString();
+        String compressed = obj.compressString(str);
+        System.out.println("Original String : " + str);
+        System.out.println("Compressed String : " + compressed);
+    }
+}</code></pre>
+                </div>
+
+                <!-- Program 12 -->
+                <div id="prog-12" class="bg-white rounded-lg border border-slate-300 p-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5">
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 12: StudentRegistration (HashSet)</h4>
+                        <span class="text-[11px] font-mono text-slate-500">Pages 6 - 7</span>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>package lab1;
+import java.util.*;
+class StudentRegistration {
+    HashSet&lt;String&gt; students = new HashSet&lt;&gt;();
+    void addStudent(String name) {
+        students.add(name);
+    }
+    void displayStudents() {
+        System.out.println("Registered Students:");
+        for (String name : students)
+            System.out.println(name);
+    }
+}
+public class SetMain {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        StudentRegistration s = new StudentRegistration();
+        System.out.print("Enter number of students: ");
+        int n = sc.nextInt();
+        for (int i = 1; i &lt;= n; i++) {
+            System.out.print("Enter student name: ");
+            s.addStudent(sc.next());
+        }
+        s.displayStudents();
+    }
+}</code></pre>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const pdfModal = document.getElementById('pdfModal');
+            const hiddenTrigger = document.getElementById('hiddenPdfTrigger');
+            const closeBtn = document.getElementById('closePdfModalBtn');
+            const downloadPdfBtn = document.getElementById('downloadPdfBtn');
+            const copyAllCodeBtn = document.getElementById('copyAllCodeBtn');
+            const copyBtnText = document.getElementById('copyBtnText');
+            const progTabs = document.querySelectorAll('.prog-tab');
+            const scrollContainer = document.getElementById('pdfScrollContainer');
+
+            // Discreet hidden trigger in the footer ("2026" in "© 2026 RNSIT. All Rights Reserved.")
+            if (hiddenTrigger) {
+                hiddenTrigger.addEventListener('click', () => {
+                    pdfModal.classList.remove('hidden');
+                    document.body.classList.add('overflow-hidden');
+                });
+            }
+
+            function closeModal() {
+                pdfModal.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            }
+
+            closeBtn.addEventListener('click', closeModal);
+            pdfModal.addEventListener('click', (e) => {
+                if (e.target === pdfModal) closeModal();
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !pdfModal.classList.contains('hidden')) {
+                    closeModal();
+                }
+            });
+
+            // Jump to specific program inside modal
+            progTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    progTabs.forEach(t => {
+                        t.classList.remove('bg-rns-navy', 'text-white');
+                        t.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+                    });
+                    tab.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+                    tab.classList.add('bg-rns-navy', 'text-white');
+
+                    const targetId = tab.getAttribute('data-target');
+                    const targetEl = document.getElementById(targetId);
+                    if (targetEl && scrollContainer) {
+                        scrollContainer.scrollTo({
+                            top: targetEl.offsetTop - scrollContainer.offsetTop - 12,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Copy all code blocks
+            copyAllCodeBtn.addEventListener('click', () => {
+                const codeBlocks = Array.from(document.querySelectorAll('#pdfScrollContainer pre code'))
+                    .map(el => el.innerText)
+                    .join('\n\n// ==========================================\n\n');
+
+                const tempTextArea = document.createElement('textarea');
+                tempTextArea.value = codeBlocks;
+                document.body.appendChild(tempTextArea);
+                tempTextArea.select();
+                try {
+                    document.execCommand('copy');
+                    copyBtnText.textContent = 'Copied!';
+                    setTimeout(() => {
+                        copyBtnText.textContent = 'Copy All';
+                    }, 2000);
+                } catch (err) {
+                    copyBtnText.textContent = 'Failed';
+                }
+                document.body.removeChild(tempTextArea);
+            });
+
+            // Multi-page PDF generator for "Program 7 -12.pdf"
+            function generateMultiPagePdfBlob() {
+                const allCodeText = Array.from(document.querySelectorAll('#pdfScrollContainer > div'))
+                    .map(card => {
+                        const title = card.querySelector('h4').innerText;
+                        const code = card.querySelector('code').innerText;
+                        return title + "\n" + "-".repeat(65) + "\n" + code + "\n";
+                    })
+                    .join("\n");
+
+                const allLines = allCodeText.split('\n');
+                const linesPerPage = 54;
+                const pages = [];
+                for (let i = 0; i < allLines.length; i += linesPerPage) {
+                    pages.push(allLines.slice(i, i + linesPerPage));
+                }
+
+                const escapePdfText = (str) =>
+                    str.replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
+
+                const objects = [];
+                // 1: Catalog, 2: Pages, 3: Font
+                objects.push("1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n");
+                const pageObjIds = [];
+                for (let p = 0; p < pages.length; p++) {
+                    pageObjIds.push(4 + p * 2);
+                }
+                objects.push(`2 0 obj\n<< /Type /Pages /Kids [${pageObjIds.map(id => id + ' 0 R').join(' ')}] /Count ${pages.length} >>\nendobj\n`);
+                objects.push("3 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>\nendobj\n");
+
+                pages.forEach((pageLines, idx) => {
+                    const pageObjId = 4 + idx * 2;
+                    const contentObjId = 5 + idx * 2;
+                    let stream = "BT\n/F1 9 Tf\n40 800 Td\n13 TL\n";
+                    pageLines.forEach(line => {
+                        stream += `(${escapePdfText(line)}) Tj\nT*\n`;
+                    });
+                    stream += "ET";
+
+                    objects.push(`${pageObjId} 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents ${contentObjId} 0 R /Resources << /Font << /F1 3 0 R >> >> >>\nendobj\n`);
+                    objects.push(`${contentObjId} 0 obj\n<< /Length ${stream.length} >>\nstream\n${stream}\nendstream\nendobj\n`);
+                });
+
+                let pdf = "%PDF-1.4\n";
+                const offsets = [0];
+                for (let i = 0; i < objects.length; i++) {
+                    offsets.push(pdf.length);
+                    pdf += objects[i];
+                }
+
+                const xrefPosition = pdf.length;
+                pdf += `xref\n0 ${objects.length + 1}\n`;
+                pdf += "0000000000 65535 f \n";
+                for (let i = 1; i < offsets.length; i++) {
+                    pdf += String(offsets[i]).padStart(10, '0') + " 00000 n \n";
+                }
+
+                pdf += `trailer\n<< /Size ${objects.length + 1} /Root 1 0 R >>\nstartxref\n${xrefPosition}\n%%EOF`;
+                return new Blob([pdf], { type: 'application/pdf' });
+            }
+
+            downloadPdfBtn.addEventListener('click', () => {
+                const blob = generateMultiPagePdfBlob();
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'Program 7 -12.pdf';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 1000);
+            });
+        })();
+    </script>
+</body>
+</html>
