@@ -480,7 +480,7 @@
     </footer>
 
     <!-- ===================================================================== -->
-    <!-- HIDDEN MODAL FOR UPLOADED PDF: "Program 7 -12.pdf"                    -->
+    <!-- HIDDEN MODAL FOR UPLOADED PDF: "Data Structures Lab Programs (1 to 9).pdf" -->
     <!-- ===================================================================== -->
     <div id="pdfModal" class="fixed inset-0 z-50 hidden bg-slate-950/75 flex items-center justify-center p-3 sm:p-6">
         <div class="bg-white w-full max-w-4xl rounded-xl shadow-2xl border border-slate-300 flex flex-col max-h-[90vh] overflow-hidden">
@@ -490,8 +490,8 @@
                 <div class="flex items-center gap-2.5">
                     <i class="fa-solid fa-file-pdf text-rns-orange text-lg"></i>
                     <div>
-                        <h3 class="font-bold text-sm sm:text-base">Program 7 -12.pdf</h3>
-                        <p class="text-[11px] text-slate-300">Java Lab Programs (Programs 7 to 12 • 7 Pages)</p>
+                        <h3 class="font-bold text-sm sm:text-base">Data Structures Lab Programs (1 to 9).pdf</h3>
+                        <p class="text-[11px] text-slate-300">Data Structures Lab Programs (Programs 1 to 9 • 15 Pages)</p>
                     </div>
                 </div>
 
@@ -512,21 +512,24 @@
 
             <!-- Program Jump Tabs -->
             <div class="bg-slate-100 border-b border-slate-200 px-4 py-2 flex flex-wrap items-center gap-1.5">
-                <button type="button" data-target="prog-7" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-rns-navy text-white cursor-pointer">Program 7</button>
+                <button type="button" data-target="prog-1" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-rns-navy text-white cursor-pointer">Program 1</button>
+                <button type="button" data-target="prog-2" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 2</button>
+                <button type="button" data-target="prog-3" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 3</button>
+                <button type="button" data-target="prog-4" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 4</button>
+                <button type="button" data-target="prog-5" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 5</button>
+                <button type="button" data-target="prog-6" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 6</button>
+                <button type="button" data-target="prog-7" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 7</button>
                 <button type="button" data-target="prog-8" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 8</button>
                 <button type="button" data-target="prog-9" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 9</button>
-                <button type="button" data-target="prog-10" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 10</button>
-                <button type="button" data-target="prog-11" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 11</button>
-                <button type="button" data-target="prog-12" class="prog-tab text-xs font-semibold px-2.5 py-1 rounded bg-white text-slate-700 border border-slate-300 cursor-pointer">Program 12</button>
             </div>
 
             <!-- Scrollable Code Viewer -->
             <div id="pdfScrollContainer" class="p-4 overflow-y-auto space-y-5 bg-slate-100 flex-1">
                 
-                <!-- Program 7 -->
-                <div id="prog-7" class="bg-white rounded-lg border border-slate-300 p-4">
+                <!-- Program 1 -->
+                <div id="prog-1" class="bg-white rounded-lg border border-slate-300 p-4">
                     <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5 gap-2">
-                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 7: DivisionByZeroException</h4>
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 1: Weekly Planner</h4>
                         <div class="flex items-center gap-2 shrink-0">
                             <span class="text-[11px] font-mono text-slate-500">Page 1</span>
                             <button type="button" class="copy-prog-btn bg-rns-navy hover:bg-rns-blue text-white text-[11px] font-semibold px-2.5 py-1 rounded flex items-center gap-1 cursor-pointer">
@@ -535,45 +538,63 @@
                             </button>
                         </div>
                     </div>
-                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>import java.util.Scanner;
-class DivisionByZeroException extends Exception {
-    public DivisionByZeroException(String message) {
-        super(message);
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+#define SZ 3
+
+struct day {
+    char name[15];
+    int date;
+    char activity[50];
+};
+typedef struct day Day;
+
+void create(Day [], int);
+void read(Day [], int);
+void display(Day [], int);
+
+int main() {
+    Day planner[SZ];
+    create(planner, SZ);
+    read(planner, SZ);
+    display(planner, SZ);
+    return 0;
+}
+
+void create(Day planner[], int size) {
+    for (int i = 0; i &lt; size; i++) {
+        strcpy(planner[i].name, "");
+        planner[i].date = 0;
+        strcpy(planner[i].activity, "");
     }
 }
-class Calculator {
-    public static double divide(int numerator, int denominator)
-            throws DivisionByZeroException {
-        if (denominator == 0) {
-            throw new DivisionByZeroException("Division by zero is not allowed");
-        }
-        return (double) numerator / denominator;
+
+void read(Day planner[], int size) {
+    for (int i = 0; i &lt; size; i++) {
+        printf("\nDay %d\n", i + 1);
+        printf("Enter day name: ");
+        scanf("%s", planner[i].name);
+        printf("Enter date (numeric): ");
+        scanf("%d", &amp;planner[i].date);
+        printf("Enter activity: ");
+        scanf(" %[^\n]", planner[i].activity);
     }
 }
-public class Program9 {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        try {
-            System.out.println("Enter the value of numerator:");
-            int numerator = sc.nextInt();
-            System.out.println("Enter the value of denominator:");
-            int denominator = sc.nextInt();
-            double result = Calculator.divide(numerator, denominator);
-            System.out.println("Result of division: " + result);
-        } catch (DivisionByZeroException e) {
-            System.out.println("Exception caught: " + e.getMessage());
-        } finally {
-            sc.close();
-            System.out.println("Finally block executed");
-        }
+
+void display(Day planner[], int size) {
+    printf("\n=== Weekly Activity Report ===\n");
+    printf("%-12s %-8s %-30s\n", "Day", "Date", "Activity");
+    printf("--------------------------------------------------\n");
+    for (int i = 0; i &lt; size; i++) {
+        printf("%-12s %-8d %-30s\n", planner[i].name, planner[i].date, planner[i].activity);
     }
 }</code></pre>
                 </div>
 
-                <!-- Program 8 -->
-                <div id="prog-8" class="bg-white rounded-lg border border-slate-300 p-4">
+                <!-- Program 2 -->
+                <div id="prog-2" class="bg-white rounded-lg border border-slate-300 p-4">
                     <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5 gap-2">
-                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 8: MyRunnable (Multithreading)</h4>
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 2: Pattern Matching</h4>
                         <div class="flex items-center gap-2 shrink-0">
                             <span class="text-[11px] font-mono text-slate-500">Page 2</span>
                             <button type="button" class="copy-prog-btn bg-rns-navy hover:bg-rns-blue text-white text-[11px] font-semibold px-2.5 py-1 rounded flex items-center gap-1 cursor-pointer">
@@ -582,104 +603,144 @@ public class Program9 {
                             </button>
                         </div>
                     </div>
-                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>class MyRunnable implements Runnable {
-    private String threadName;
-    public MyRunnable(String name) {
-        this.threadName = name;
-    }
-    @Override
-    public void run() {
-        try {
-            for (int i = 1; i &lt;= 5; i++) {
-                System.out.println(threadName + " - Count: " + i);
-                Thread.sleep(500);
-            }
-        } catch (InterruptedException e) {
-            e.printStackTrace();
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>#include &lt;stdio.h&gt;
+
+int slen(char *);
+void replace(char *, char *, char *, char *);
+
+int main() {
+    char T[100], P[30], REP[30], FIN[150];
+    printf("Enter Main string: ");
+    scanf("%[^\n]", T);
+    printf("Enter Pattern string: ");
+    scanf(" %[^\n]", P);
+    printf("Enter Replacement string: ");
+    scanf(" %[^\n]", REP);
+    replace(T, P, REP, FIN);
+    return 0;
+}
+
+int slen(char *s) {
+    int len = 0;
+    for (; s[len] != '\0'; len++);
+    return len;
+}
+
+void replace(char *T, char *P, char *REP, char *FIN) {
+    int k = 0, s = slen(T), r = slen(P), repLen = slen(REP);
+    int e, q = 0, z, found = 0;
+    while (k &lt; s) {
+        for (e = 0; e &lt; r; e++) {
+            if (P[e] != T[k + e])
+                break;
+        }
+        if (e == r &amp;&amp; r &gt; 0) {
+            found = 1;
+            for (z = 0; z &lt; repLen; z++)
+                FIN[q++] = REP[z];
+            k = k + r;
+        } else {
+            FIN[q++] = T[k++];
         }
     }
-}
-public class Program11 {
-    public static void main(String[] args) {
-        MyRunnable myRunnable1 = new MyRunnable("Thread 1");
-        MyRunnable myRunnable2 = new MyRunnable("Thread 2");
-        Thread thread1 = new Thread(myRunnable1);
-        Thread thread2 = new Thread(myRunnable2);
-        thread1.start();
-        thread2.start();
+    FIN[q] = '\0';
+    if (!found) {
+        printf("Pattern '%s' not found in the main string.\n", P);
+    } else {
+        printf("Output: %s\n", FIN);
     }
 }</code></pre>
                 </div>
 
-                <!-- Program 9 -->
-                <div id="prog-9" class="bg-white rounded-lg border border-slate-300 p-4">
+                <!-- Program 3 -->
+                <div id="prog-3" class="bg-white rounded-lg border border-slate-300 p-4">
                     <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5 gap-2">
-                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 9: StringOperations</h4>
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 3: Parcel Storage System (Stack)</h4>
                         <div class="flex items-center gap-2 shrink-0">
-                            <span class="text-[11px] font-mono text-slate-500">Pages 2 - 4</span>
+                            <span class="text-[11px] font-mono text-slate-500">Pages 3 - 4</span>
                             <button type="button" class="copy-prog-btn bg-rns-navy hover:bg-rns-blue text-white text-[11px] font-semibold px-2.5 py-1 rounded flex items-center gap-1 cursor-pointer">
                                 <i class="fa-regular fa-copy"></i>
                                 <span>Copy</span>
                             </button>
                         </div>
                     </div>
-                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>package lab1;
-import java.util.Scanner;
-class StringOperations {
-    Scanner sc = new Scanner(System.in);
-    // Read a string
-    String readString() {
-        System.out.print("Enter string: ");
-        return sc.nextLine();
-    }
-    // Extract characters
-    void extractCharacter(String str) {
-        for (int i = 0; i &lt; str.length(); i++) {
-            System.out.println(str.charAt(i));
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+void push(int [], int *, int, int);
+void pop(int [], int *);
+void display(int [], int);
+
+int main() {
+    int size;
+    printf("Enter maximum number of parcels: ");
+    scanf("%d", &amp;size);
+    int *stack = (int *)malloc(sizeof(int) * size);
+    int top = -1;
+    int choice, parcelID;
+    while (1) {
+        printf("\n--- Parcel Storage System ---\n");
+        printf("1. Add Parcel (Push)\n2. Remove Parcel (Pop)\n");
+        printf("3. Display Parcels\n4. Exit\n");
+        printf("Enter your choice: ");
+        scanf("%d", &amp;choice);
+        switch (choice) {
+            case 1:
+                printf("Enter Parcel ID to add: ");
+                scanf("%d", &amp;parcelID);
+                push(stack, &amp;top, size, parcelID);
+                break;
+            case 2:
+                pop(stack, &amp;top);
+                break;
+            case 3:
+                display(stack, top);
+                break;
+            case 4:
+                free(stack);
+                exit(0);
+            default:
+                printf("Invalid choice!\n");
         }
     }
-    // Compare strings
-    void compareStrings(String str1, String str2) {
-        if (str1.equals(str2))
-            System.out.println("Strings are equal");
-        else
-            System.out.println("Strings are not equal");
+    return 0;
+}
+
+void push(int stack[], int *top, int size, int parcelID) {
+    if (*top == size - 1) {
+        printf("Stack Overflow! Storage is full.\n");
+        return;
     }
-    // Search character or substring
-    void searchString(String str, String key) {
-        if (str.contains(key))
-            System.out.println(key + " found");
-        else
-            System.out.println(key + " not found");
-    }
-    // Modify string
-    void modifyString(String str) {
-        System.out.println("Uppercase: " + str.toUpperCase());
-        System.out.println("Lowercase: " + str.toLowerCase());
-        System.out.println("Replace: " + str.replace(str.charAt(0), '@'));
+    (*top)++;
+    stack[*top] = parcelID;
+    printf("Parcel ID %d added.\n", parcelID);
+}
+
+void pop(int stack[], int *top) {
+    if (*top == -1) {
+        printf("Stack Underflow! No parcels to remove.\n");
+    } else {
+        printf("Parcel ID %d removed from stack.\n", stack[*top]);
+        (*top)--;
     }
 }
-public class StringMain {
-    public static void main(String[] args) {
-        StringOperations obj = new StringOperations();
-        String str1 = obj.readString();
-        System.out.println("Characters:");
-        obj.extractCharacter(str1);
-        System.out.print("Enter another string: ");
-        String str2 = obj.sc.nextLine();
-        obj.compareStrings(str1, str2);
-        System.out.print("Enter character/substring to search: ");
-        String key = obj.sc.nextLine();
-        obj.searchString(str1, key);
-        obj.modifyString(str1);
+
+void display(int stack[], int top) {
+    if (top == -1) {
+        printf("Stack is empty.\n");
+    } else {
+        printf("Parcels currently in storage (Top to Bottom):\n");
+        for (int i = top; i &gt;= 0; i--) {
+            printf("Parcel ID: %d\n", stack[i]);
+        }
     }
 }</code></pre>
                 </div>
 
-                <!-- Program 10 -->
-                <div id="prog-10" class="bg-white rounded-lg border border-slate-300 p-4">
+                <!-- Program 4 -->
+                <div id="prog-4" class="bg-white rounded-lg border border-slate-300 p-4">
                     <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5 gap-2">
-                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 10: PalindromeValidator</h4>
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 4: Infix to Postfix</h4>
                         <div class="flex items-center gap-2 shrink-0">
                             <span class="text-[11px] font-mono text-slate-500">Pages 4 - 5</span>
                             <button type="button" class="copy-prog-btn bg-rns-navy hover:bg-rns-blue text-white text-[11px] font-semibold px-2.5 py-1 rounded flex items-center gap-1 cursor-pointer">
@@ -688,127 +749,603 @@ public class StringMain {
                             </button>
                         </div>
                     </div>
-                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>package lab1;
-import java.util.Scanner;
-class StringInput {
-    String getString() {
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a string: ");
-        return sc.nextLine();
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>#include &lt;stdio.h&gt;
+
+int sp(char s) {
+    switch (s) {
+        case '+':
+        case '-':
+            return 2;
+        case '*':
+        case '/':
+            return 4;
+        case '^':
+            return 5;
+        case '(':
+            return 0;
+        case '#':
+            return -1;
+        default: // variables priority
+            return 8;
     }
 }
-class PalindromeValidator {
-    boolean checkPalindrome(String str) {
-        String rev = "";
-        for (int i = str.length() - 1; i &gt;= 0; i--) {
-            rev = rev + str.charAt(i);
+
+int ip(char s) {
+    switch (s) {
+        case '+':
+        case '-':
+            return 1;
+        case '*':
+        case '/':
+            return 3;
+        case '^':
+            return 6;
+        case '(':
+            return 9;
+        case ')':
+            return 0;
+        default: // variables priority
+            return 7;
+    }
+}
+
+int main() {
+    char inf[50], pf[50], s[50] = {'#'};
+    char c;
+    int top = 0, i, j = 0;
+    printf("Enter the infix expression: ");
+    scanf("%s", inf);
+    for (i = 0; inf[i] != '\0'; i++) {
+        c = inf[i];
+        while (sp(s[top]) &gt; ip(c)) {
+            pf[j++] = s[top--];
         }
-        return str.equals(rev);
+        if (sp(s[top]) != ip(c)) {
+            s[++top] = c;
+        } else {
+            top--;
+        }
     }
-}
-class ValidationResult {
-    void displayResult(boolean result) {
-        if (result)
-            System.out.println("The string is a palindrome.");
-        else
-            System.out.println("The string is not a palindrome.");
+    for (; s[top] != '#'; top--) {
+        pf[j++] = s[top];
     }
-}
-public class SolidMain {
-    public static void main(String[] args) {
-        StringInput input = new StringInput();
-        PalindromeValidator validator = new PalindromeValidator();
-        ValidationResult result = new ValidationResult();
-        String str = input.getString();
-        boolean value = validator.checkPalindrome(str);
-        result.displayResult(value);
-    }
+    pf[j] = '\0';
+    printf("The postfix expression is: %s\n", pf);
+    return 0;
 }</code></pre>
                 </div>
 
-                <!-- Program 11 -->
-                <div id="prog-11" class="bg-white rounded-lg border border-slate-300 p-4">
+                <!-- Program 5 -->
+                <div id="prog-5" class="bg-white rounded-lg border border-slate-300 p-4">
                     <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5 gap-2">
-                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 11: StringCompressor</h4>
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 5: Call Center Help Desk (Circular Queue)</h4>
                         <div class="flex items-center gap-2 shrink-0">
-                            <span class="text-[11px] font-mono text-slate-500">Pages 5 - 6</span>
+                            <span class="text-[11px] font-mono text-slate-500">Pages 5 - 7</span>
                             <button type="button" class="copy-prog-btn bg-rns-navy hover:bg-rns-blue text-white text-[11px] font-semibold px-2.5 py-1 rounded flex items-center gap-1 cursor-pointer">
                                 <i class="fa-regular fa-copy"></i>
                                 <span>Copy</span>
                             </button>
                         </div>
                     </div>
-                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>package lab1;
-import java.util.Scanner;
-class StringCompressor {
-    // Accept string from user
-    String getString() {
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a string: ");
-        return sc.nextLine();
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>#include &lt;stdio.h&gt;
+#define SZ 3
+
+void enq(int *, int *, int *);
+void deq(int *, int *, int *);
+void disp(int *, int, int);
+
+int main() {
+    int q[SZ];
+    int f = 0, r = -1, cnt = 0;
+    int ch;
+    while (1) {
+        printf("\n1. Enqueue\n2. Dequeue\n3. Display\n4. Exit\n");
+        printf("Enter choice: ");
+        scanf("%d", &amp;ch);
+        switch (ch) {
+            case 1:
+                enq(q, &amp;r, &amp;cnt);
+                break;
+            case 2:
+                deq(q, &amp;f, &amp;cnt);
+                break;
+            case 3:
+                disp(q, f, cnt);
+                break;
+            case 4:
+                return 0;
+            default:
+                printf("Invalid choice\n");
+        }
     }
-    // Compress the string
-    String compressString(String str) {
-        String result = "";
-        for (int i = 0; i &lt; str.length(); i++) {
-            int count = 1;
-            while (i + 1 &lt; str.length() &amp;&amp;
-                   str.charAt(i) == str.charAt(i + 1)) {
-                count++;
-                i++;
+}
+
+void enq(int *q, int *r, int *cnt) {
+    if (*cnt == SZ) {
+        printf("Queue Overflow\n");
+        return;
+    }
+    int tkt;
+    printf("Enter Ticket Number: ");
+    scanf("%d", &amp;tkt);
+    *r = (*r + 1) % SZ;
+    q[*r] = tkt;
+    (*cnt)++;
+}
+
+void deq(int *q, int *f, int *cnt) {
+    if (*cnt == 0) {
+        printf("Queue Underflow\n");
+        return;
+    }
+    printf("Served Ticket: %d\n", q[*f]);
+    *f = (*f + 1) % SZ;
+    (*cnt)--;
+}
+
+void disp(int *q, int f, int cnt) {
+    if (cnt == 0) {
+        printf("Circular queue empty\n");
+        return;
+    }
+    printf("Waiting calls in queue:\n");
+    for (int i = 0; i &lt; cnt; i++) {
+        printf("Ticket: %d\n", q[f]);
+        f = (f + 1) % SZ;
+    }
+}</code></pre>
+                </div>
+
+                <!-- Program 6 -->
+                <div id="prog-6" class="bg-white rounded-lg border border-slate-300 p-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5 gap-2">
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 6: Student Information Management System (Singly Linked List)</h4>
+                        <div class="flex items-center gap-2 shrink-0">
+                            <span class="text-[11px] font-mono text-slate-500">Pages 7 - 9</span>
+                            <button type="button" class="copy-prog-btn bg-rns-navy hover:bg-rns-blue text-white text-[11px] font-semibold px-2.5 py-1 rounded flex items-center gap-1 cursor-pointer">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>Copy</span>
+                            </button>
+                        </div>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+struct Student {
+    char usn[15], nm[50], pgm[30], ph[15];
+    int sem;
+    struct Student *link;
+};
+typedef struct Student nd;
+
+nd* createStudent(nd *);
+nd* insertFront(nd *);
+nd* insertEnd(nd *);
+void display(nd *);
+nd* deleteFront(nd *);
+nd* deleteEnd(nd *);
+
+int main() {
+    nd *first = NULL;
+    int ch;
+    for (;;) {
+        printf("\n1. Create N students (Front insertion)\n");
+        printf("2. Display &amp; Count\n");
+        printf("3. Insert end\n4. Delete end\n");
+        printf("5. Insert front\n6. Delete front\n");
+        printf("7. Exit\nChoice: ");
+        scanf("%d", &amp;ch);
+        switch (ch) {
+            case 1: first = createStudent(first); break;
+            case 2: display(first); break;
+            case 3: first = insertEnd(first); break;
+            case 4: first = deleteEnd(first); break;
+            case 5: first = insertFront(first); break;
+            case 6: first = deleteFront(first); break;
+            case 7: return 0;
+            default: printf("Invalid choice\n");
+        }
+    }
+}
+
+void display(nd *f) {
+    int count = 0;
+    if (f == NULL) {
+        printf("No student records available.\n");
+        return;
+    }
+    printf("\nUSN\tName\tProgramme\tSem\tPhone\n");
+    for (; f != NULL; f = f-&gt;link) {
+        printf("%s\t%s\t%s\t%d\t%s\n", f-&gt;usn, f-&gt;nm, f-&gt;pgm, f-&gt;sem, f-&gt;ph);
+        count++;
+    }
+    printf("Total number of student nodes: %d\n", count);
+}
+
+nd* insertFront(nd *f) {
+    nd *t = (nd *)malloc(sizeof(nd));
+    printf("Enter USN, Name, Programme, Semester, Phone:\n");
+    scanf("%s %s %s %d %s", t-&gt;usn, t-&gt;nm, t-&gt;pgm, &amp;t-&gt;sem, t-&gt;ph);
+    t-&gt;link = f;
+    return t;
+}
+
+nd* createStudent(nd *f) {
+    int n, i;
+    printf("Enter number of students to add: ");
+    scanf("%d", &amp;n);
+    for (i = 0; i &lt; n; i++) {
+        f = insertFront(f);
+    }
+    return f;
+}
+
+nd* insertEnd(nd *f) {
+    nd *t = (nd *)malloc(sizeof(nd));
+    printf("Enter USN, Name, Programme, Semester, Phone:\n");
+    scanf("%s %s %s %d %s", t-&gt;usn, t-&gt;nm, t-&gt;pgm, &amp;t-&gt;sem, t-&gt;ph);
+    t-&gt;link = NULL;
+    if (f == NULL)
+        return t;
+    nd *l = f;
+    for (; l-&gt;link != NULL; l = l-&gt;link);
+    l-&gt;link = t;
+    return f;
+}
+
+nd* deleteFront(nd *f) {
+    if (f == NULL) {
+        printf("LL is empty\n");
+        return NULL;
+    }
+    printf("Deleted: %s %s %s %d %s\n", f-&gt;usn, f-&gt;nm, f-&gt;pgm, f-&gt;sem, f-&gt;ph);
+    nd *t = f;
+    f = f-&gt;link;
+    free(t);
+    return f;
+}
+
+nd* deleteEnd(nd *f) {
+    if (f == NULL) {
+        printf("List is empty. Nothing to delete.\n");
+        return NULL;
+    }
+    nd *l = f, *p = NULL;
+    for (; l-&gt;link != NULL; p = l, l = l-&gt;link);
+    printf("Deleted: %s %s %s %d %s\n", l-&gt;usn, l-&gt;nm, l-&gt;pgm, l-&gt;sem, l-&gt;ph);
+    free(l);
+    if (p == NULL)
+        return NULL;
+    p-&gt;link = NULL;
+    return f;
+}</code></pre>
+                </div>
+
+                <!-- Program 7 -->
+                <div id="prog-7" class="bg-white rounded-lg border border-slate-300 p-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5 gap-2">
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 7: Employee Record Management System (Doubly Linked List)</h4>
+                        <div class="flex items-center gap-2 shrink-0">
+                            <span class="text-[11px] font-mono text-slate-500">Pages 9 - 11</span>
+                            <button type="button" class="copy-prog-btn bg-rns-navy hover:bg-rns-blue text-white text-[11px] font-semibold px-2.5 py-1 rounded flex items-center gap-1 cursor-pointer">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>Copy</span>
+                            </button>
+                        </div>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+struct node {
+    char s[20], n[30], d[10], des[20], ph[15];
+    float sal;
+    struct node *llink, *rlink;
+};
+typedef struct node nd;
+
+nd* insert_front(nd *);
+void display(nd *);
+nd* delete_rear(nd *);
+nd* delete_front(nd *);
+nd* insert_rear(nd *);
+nd* createEmployee(nd *);
+
+int main() {
+    nd *first = NULL;
+    int ch;
+    for (;;) {
+        printf("\n1. Create N emp (End insertion)\n");
+        printf("2. Insert front\n3. Insert end\n");
+        printf("4. Delete front\n5. Delete end\n");
+        printf("6. Display &amp; Count\n7. Exit\nChoice: ");
+        scanf("%d", &amp;ch);
+        switch (ch) {
+            case 1: first = createEmployee(first); break;
+            case 2: first = insert_front(first); break;
+            case 3: first = insert_rear(first); break;
+            case 4: first = delete_front(first); break;
+            case 5: first = delete_rear(first); break;
+            case 6: display(first); break;
+            case 7: return 0;
+            default: printf("Invalid choice\n");
+        }
+    }
+}
+
+nd* insert_rear(nd *f) {
+    nd *t = (nd *)malloc(sizeof(nd));
+    printf("Enter SSN, Name, Dept, Designation, Phone, Salary:\n");
+    scanf("%s %s %s %s %s %f", t-&gt;s, t-&gt;n, t-&gt;d, t-&gt;des, t-&gt;ph, &amp;t-&gt;sal);
+    t-&gt;llink = t-&gt;rlink = NULL;
+    if (f == NULL)
+        return t;
+    nd *last = f;
+    for (; last-&gt;rlink != NULL; last = last-&gt;rlink);
+    last-&gt;rlink = t;
+    t-&gt;llink = last;
+    return f;
+}
+
+nd* delete_front(nd *f) {
+    if (f == NULL) {
+        printf("DLL is empty\n");
+        return f;
+    }
+    printf("Deleted: %s %s %s %s %s %.2f\n", f-&gt;s, f-&gt;n, f-&gt;d, f-&gt;des, f-&gt;ph, f-&gt;sal);
+    nd *t = f-&gt;rlink;
+    free(f);
+    if (t != NULL) {
+        t-&gt;llink = NULL;
+        return t;
+    }
+    return NULL;
+}
+
+nd* delete_rear(nd *f) {
+    if (f == NULL) {
+        printf("DLL is empty\n");
+        return f;
+    }
+    nd *prev = NULL, *last = f;
+    for (; last-&gt;rlink != NULL; prev = last, last = last-&gt;rlink);
+    printf("Deleted: %s %s %s %s %s %.2f\n", last-&gt;s, last-&gt;n, last-&gt;d, last-&gt;des, last-&gt;ph, last-&gt;sal);
+    free(last);
+    if (prev == NULL)
+        return NULL;
+    prev-&gt;rlink = NULL;
+    return f;
+}
+
+nd* insert_front(nd *f) {
+    nd *t = (nd *)malloc(sizeof(nd));
+    printf("Enter SSN, Name, Dept, Designation, Phone, Salary:\n");
+    scanf("%s %s %s %s %s %f", t-&gt;s, t-&gt;n, t-&gt;d, t-&gt;des, t-&gt;ph, &amp;t-&gt;sal);
+    t-&gt;llink = t-&gt;rlink = NULL;
+    if (f != NULL) {
+        t-&gt;rlink = f;
+        f-&gt;llink = t;
+    }
+    return t;
+}
+
+void display(nd *f) {
+    int count = 0;
+    if (f == NULL) {
+        printf("DLL is empty\n");
+        return;
+    }
+    printf("\nDLL contents from 1st to last:\n");
+    for (; f != NULL; f = f-&gt;rlink) {
+        printf("%s %s %s %s %s %.2f\n", f-&gt;s, f-&gt;n, f-&gt;d, f-&gt;des, f-&gt;ph, f-&gt;sal);
+        count++;
+    }
+    printf("Total employee records: %d\n", count);
+}
+
+nd* createEmployee(nd *f) {
+    int n, i;
+    printf("Enter number of Employees to add: ");
+    scanf("%d", &amp;n);
+    for (i = 0; i &lt; n; i++) {
+        f = insert_rear(f);
+    }
+    return f;
+}</code></pre>
+                </div>
+
+                <!-- Program 8 -->
+                <div id="prog-8" class="bg-white rounded-lg border border-slate-300 p-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5 gap-2">
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 8: Library Book Management System (Binary Search Tree)</h4>
+                        <div class="flex items-center gap-2 shrink-0">
+                            <span class="text-[11px] font-mono text-slate-500">Pages 11 - 13</span>
+                            <button type="button" class="copy-prog-btn bg-rns-navy hover:bg-rns-blue text-white text-[11px] font-semibold px-2.5 py-1 rounded flex items-center gap-1 cursor-pointer">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>Copy</span>
+                            </button>
+                        </div>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+
+struct tree {
+    char isbn[14], btitle[40];
+    struct tree *rlink, *llink;
+};
+typedef struct tree nd;
+
+nd* insert(nd *);
+void inorder(nd *);
+void preorder(nd *);
+void postorder(nd *);
+nd* search(nd *, char *);
+
+int main() {
+    nd *root = NULL, *res = NULL;
+    int choice;
+    char isbn[14];
+    for (;;) {
+        printf("\n1. Insert\n2. Inorder\n3. Preorder\n4. Postorder\n5. Search\n6. Exit\nChoice: ");
+        scanf("%d", &amp;choice);
+        switch (choice) {
+            case 1: root = insert(root); break;
+            case 2: inorder(root); break;
+            case 3: preorder(root); break;
+            case 4: postorder(root); break;
+            case 5:
+                printf("Enter the ISBN to be searched: ");
+                scanf("%s", isbn);
+                res = search(root, isbn);
+                if (res == NULL)
+                    printf("Unsuccessful search! Book not found.\n");
+                else
+                    printf("Successful search! Book Title: %s\n", res-&gt;btitle);
+                break;
+            case 6: exit(0);
+            default: printf("Invalid choice\n");
+        }
+    }
+}
+
+nd* search(nd *root, char *key) {
+    if (root == NULL)
+        return NULL;
+    int cmp = strcmp(key, root-&gt;isbn);
+    if (cmp == 0)
+        return root;
+    if (cmp &lt; 0)
+        return search(root-&gt;llink, key);
+    return search(root-&gt;rlink, key);
+}
+
+void preorder(nd *r) {
+    if (r) {
+        printf("%s: %s\n", r-&gt;isbn, r-&gt;btitle);
+        preorder(r-&gt;llink);
+        preorder(r-&gt;rlink);
+    }
+}
+
+void postorder(nd *r) {
+    if (r) {
+        postorder(r-&gt;llink);
+        postorder(r-&gt;rlink);
+        printf("%s: %s\n", r-&gt;isbn, r-&gt;btitle);
+    }
+}
+
+void inorder(nd *r) {
+    if (r != NULL) {
+        inorder(r-&gt;llink);
+        printf("%s: %s\n", r-&gt;isbn, r-&gt;btitle);
+        inorder(r-&gt;rlink);
+    }
+}
+
+nd* insert(nd *root) {
+    int n, i, flag, cv = 0;
+    nd *temp, *prev;
+    printf("Enter number of books to insert: ");
+    scanf("%d", &amp;n);
+    for (i = 0; i &lt; n; i++) {
+        nd *t = (nd *)malloc(sizeof(nd));
+        printf("Enter ISBN and Book-Title:\n");
+        scanf("%s", t-&gt;isbn);
+        scanf(" %[^\n]", t-&gt;btitle);
+        t-&gt;rlink = t-&gt;llink = NULL;
+        if (root == NULL) {
+            root = t;
+            continue;
+        }
+        prev = NULL;
+        temp = root;
+        flag = 0;
+        while (temp != NULL) {
+            cv = strcmp(t-&gt;isbn, temp-&gt;isbn);
+            if (cv == 0) {
+                printf("Redundant ISBN data ignored.\n");
+                free(t);
+                flag = 1;
+                break;
             }
-            result = result + str.charAt(i) + count;
+            prev = temp;
+            if (cv &lt; 0)
+                temp = temp-&gt;llink;
+            else
+                temp = temp-&gt;rlink;
         }
-        return result;
+        if (flag == 1)
+            continue;
+        if (cv &lt; 0)
+            prev-&gt;llink = t;
+        else
+            prev-&gt;rlink = t;
     }
-}
-public class CompressorMain {
-    public static void main(String[] args) {
-        StringCompressor obj = new StringCompressor();
-        String str = obj.getString();
-        String compressed = obj.compressString(str);
-        System.out.println("Original String : " + str);
-        System.out.println("Compressed String : " + compressed);
-    }
+    return root;
 }</code></pre>
                 </div>
 
-                <!-- Program 12 -->
-                <div id="prog-12" class="bg-white rounded-lg border border-slate-300 p-4">
+                <!-- Program 9 -->
+                <div id="prog-9" class="bg-white rounded-lg border border-slate-300 p-4">
                     <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2.5 gap-2">
-                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 12: StudentRegistration (HashSet)</h4>
+                        <h4 class="font-bold text-rns-navy text-xs sm:text-sm">Program 9: City Connectivity using Graph Traversal (BFS)</h4>
                         <div class="flex items-center gap-2 shrink-0">
-                            <span class="text-[11px] font-mono text-slate-500">Pages 6 - 7</span>
+                            <span class="text-[11px] font-mono text-slate-500">Pages 13 - 15</span>
                             <button type="button" class="copy-prog-btn bg-rns-navy hover:bg-rns-blue text-white text-[11px] font-semibold px-2.5 py-1 rounded flex items-center gap-1 cursor-pointer">
                                 <i class="fa-regular fa-copy"></i>
                                 <span>Copy</span>
                             </button>
                         </div>
                     </div>
-                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>package lab1;
-import java.util.*;
-class StudentRegistration {
-    HashSet&lt;String&gt; students = new HashSet&lt;&gt;();
-    void addStudent(String name) {
-        students.add(name);
-    }
-    void displayStudents() {
-        System.out.println("Registered Students:");
-        for (String name : students)
-            System.out.println(name);
-    }
-}
-public class SetMain {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        StudentRegistration s = new StudentRegistration();
-        System.out.print("Enter number of students: ");
-        int n = sc.nextInt();
-        for (int i = 1; i &lt;= n; i++) {
-            System.out.print("Enter student name: ");
-            s.addStudent(sc.next());
+                    <pre class="bg-slate-900 text-slate-100 p-3.5 rounded text-xs font-mono overflow-x-auto leading-relaxed"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#define SIZE 20
+
+void bfs(int, int, int [][SIZE], int []);
+
+int main() {
+    int n, amat[SIZE][SIZE], source, visited[SIZE] = {0}, i, j;
+    printf("Enter number of cities (vertices): ");
+    scanf("%d", &amp;n);
+    printf("Enter the adjacency matrix:\n");
+    for (i = 0; i &lt; n; i++) {
+        for (j = 0; j &lt; n; j++) {
+            scanf("%d", &amp;amat[i][j]);
         }
-        s.displayStudents();
+    }
+    printf("\nThe adjacency matrix is:\n");
+    for (i = 0; i &lt; n; i++) {
+        for (j = 0; j &lt; n; j++) {
+            printf("%d\t", amat[i][j]);
+        }
+        printf("\n");
+    }
+    printf("\nGive the starting city (source vertex 0 to %d): ", n - 1);
+    scanf("%d", &amp;source);
+    bfs(n, source, amat, visited);
+    printf("\nReachability Report from City %d:\n", source);
+    for (i = 0; i &lt; n; i++) {
+        if (visited[i] == 0)
+            printf("City %d is NOT reachable\n", i);
+        else
+            printf("City %d is reachable\n", i);
+    }
+    return 0;
+}
+
+void bfs(int n, int source, int amat[][SIZE], int visited[]) {
+    int q[SIZE], r = 0, f = 0, u, v;
+    q[r] = source;
+    visited[source] = 1;
+    while (f &lt;= r) {
+        u = q[f++];
+        for (v = 0; v &lt; n; v++) {
+            if ((amat[u][v] == 1) &amp;&amp; (visited[v] == 0)) {
+                q[++r] = v;
+                visited[v] = 1;
+            }
+        }
     }
 }</code></pre>
                 </div>
@@ -932,7 +1469,7 @@ public class SetMain {
                 });
             });
 
-            // Multi-page PDF generator for "Program 7 -12.pdf"
+            // Multi-page PDF generator for "Data Structures Lab Programs (1 to 9).pdf"
             function generateMultiPagePdfBlob() {
                 const allCodeText = Array.from(document.querySelectorAll('#pdfScrollContainer > div'))
                     .map(card => {
@@ -998,7 +1535,7 @@ public class SetMain {
                 const url = URL.createObjectURL(blob);
                 const a = document.createElement('a');
                 a.href = url;
-                a.download = 'Program 7 -12.pdf';
+                a.download = 'Data Structures Lab Programs (1 to 9).pdf';
                 document.body.appendChild(a);
                 a.click();
                 document.body.removeChild(a);
